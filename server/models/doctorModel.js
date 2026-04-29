@@ -57,7 +57,7 @@ const doctorSchema=new mongoose.Schema({
         required:true,
     },
 
-    date:{type:Number,required:true},
+    date:{type:Number,default:Date.now},
     slots_booked:{type:Object,default:{}}
 
 },{minimize:false})

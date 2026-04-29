@@ -43,7 +43,8 @@ const addDoctor=async(req,res)=>{
           experience,
           about,
           fees,
-          address:JSON.parse(address)
+          address:JSON.parse(address),
+          date:Date.now()
          }
 
          const newDoctor= new doctorModel(doctorData)
